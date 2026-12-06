@@ -1,0 +1,25 @@
+﻿algorithm,config_id,parameters,mean_normalized_q_b
+NonElitistEA,0,"{""mu"": 1, ""offspring_count"": 4}",1.3992209057022214
+NonElitistEA,1,"{""mu"": 4, ""offspring_count"": 12}",1.269853852388542
+NonElitistEA,2,"{""mu"": 6, ""offspring_count"": 24}",1.1987663270452757
+SimulatedAnnealing,0,"{""end_fraction"": 0.0001, ""start_fraction"": 0.001}",1.0013484988023693
+SimulatedAnnealing,1,"{""end_fraction"": 0.0001, ""start_fraction"": 0.005}",1.0345489214030195
+SimulatedAnnealing,2,"{""end_fraction"": 0.0001, ""start_fraction"": 0.02}",1.0516055929736767
+AdaptiveMutationEA,0,"{""alpha"": 1.02, ""initial_theta"": 1.0}",1.18442538273319
+AdaptiveMutationEA,1,"{""alpha"": 1.05, ""initial_theta"": 1.5}",1.1824747823348927
+AdaptiveMutationEA,2,"{""alpha"": 1.05, ""initial_theta"": 3.0}",1.1718528786435307
+LehmerEDA,0,"{""elite_count"": 4, ""population_size"": 16, ""uniform_floor"": 0.05}",1.743471632657025
+LehmerEDA,1,"{""elite_count"": 8, ""population_size"": 32, ""uniform_floor"": 0.05}",1.7264760784571913
+LehmerEDA,2,"{""elite_count"": 16, ""population_size"": 64, ""uniform_floor"": 0.05}",1.7334635479632343
+QualityDiversityEA,0,"{""single_inversion_probability"": 0.5}",1.1877262886735276
+QualityDiversityEA,1,"{""single_inversion_probability"": 0.75}",1.181245078782217
+QualityDiversityEA,2,"{""single_inversion_probability"": 1.0}",1.1685746601346714
+BlackBoxMixedEA,0,"{""insertion_probability"": 0.0, ""kick_count"": 3, ""patience_factor"": 1.0}",1.007175637024968
+BlackBoxMixedEA,1,"{""insertion_probability"": 0.0, ""kick_count"": 3, ""patience_factor"": 3.0}",0.9694272790318422
+BlackBoxMixedEA,2,"{""insertion_probability"": 0.25, ""kick_count"": 3, ""patience_factor"": 1.0}",1.008126088100833
+BlackBoxMixedEA,3,"{""insertion_probability"": 0.25, ""kick_count"": 3, ""patience_factor"": 3.0}",0.9685840584847655
+BlackBoxMixedEA,4,"{""insertion_probability"": 0.5, ""kick_count"": 3, ""patience_factor"": 1.0}",1.0111525821672482
+BlackBoxMixedEA,5,"{""insertion_probability"": 0.5, ""kick_count"": 3, ""patience_factor"": 3.0}",0.9745939360833121
+GrayBoxLocalSearch,0,"{""edge_neighbors"": 6, ""patience_factor"": 0.5, ""relocation_neighbors"": 4}",0.9196720478229554
+GrayBoxLocalSearch,1,"{""edge_neighbors"": 12, ""patience_factor"": 0.5, ""relocation_neighbors"": 8}",0.9254898287174176
+GrayBoxLocalSearch,2,"{""edge_neighbors"": 24, ""patience_factor"": 0.5, ""relocation_neighbors"": 12}",0.9398158310936604

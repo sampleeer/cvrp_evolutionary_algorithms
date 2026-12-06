@@ -1,0 +1,25 @@
+test_adaptation_strict_success_and_log_balance (check_algorithms.AlgorithmChecks) ... ok
+test_all_solvers_budget_reproducibility_and_single_customer (check_algorithms.AlgorithmChecks) ... ok
+test_annealing_accepts_and_rejects_worsening (check_algorithms.AlgorithmChecks) ... ok
+test_annealing_cooling_endpoints (check_algorithms.AlgorithmChecks) ... ok
+test_black_box_access_is_size_only (check_algorithms.AlgorithmChecks) ... ok
+test_comma_selection_discards_better_parents (check_algorithms.AlgorithmChecks) ... ok
+test_fast_decoder_on_variable_demands_and_real_data (check_algorithms.AlgorithmChecks) ... ok
+test_fast_decoder_preserves_routes_and_ties (check_algorithms.AlgorithmChecks) ... ok
+test_lehmer_bijection_and_positive_probabilities (check_algorithms.AlgorithmChecks) ... ok
+test_qd_only_uses_count_after_evaluation (check_algorithms.AlgorithmChecks) ... ok
+test_sign_test_and_holm_known_cases (check_algorithms.AlgorithmChecks) ... ok
+test_baselines_budget_seed_and_global_best (check_foundation.FoundationChecks) ... ok
+test_black_box_baseline_reads_only_size (check_foundation.FoundationChecks) ... ok
+test_customer_count_excludes_depot (check_foundation.FoundationChecks) ... ok
+test_dp_against_exhaustive_boundary_masks (check_foundation.FoundationChecks) ... ok
+test_hand_calculated_example (check_foundation.FoundationChecks) ... ok
+test_native_matches_python (check_foundation.FoundationChecks) ... ok
+test_reject_invalid_permutations (check_foundation.FoundationChecks) ... ok
+test_repeat_calls_cost_budget_and_best_survives_worsening (check_foundation.FoundationChecks) ... ok
+test_route_descriptor_has_no_budget_charge (check_foundation.FoundationChecks) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.652s
+
+OK

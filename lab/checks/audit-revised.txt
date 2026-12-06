@@ -1,0 +1,2 @@
+PASS: 540 train runs, 2000 final runs, 3620 QD elites, 17 comparisons.
+PASS: original evaluator/baselines, frozen source hashes, disjoint cases, seeds, budgets, solutions, statistics.

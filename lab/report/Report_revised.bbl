@@ -1,0 +1,29 @@
+\begin{thebibliography}{1}
+\providecommand{\url}[1]{\texttt{#1}}
+\providecommand{\urlprefix}{URL }
+\providecommand{\doi}[1]{https://doi.org/#1}
+
+\bibitem{demsar2006}
+Dem{\v{s}}ar, J.: {Statistical Comparisons of Classifiers over Multiple Data
+  Sets}. Journal of Machine Learning Research  \textbf{7}(1),  1--30 (2006),
+  \url{https://jmlr.org/papers/v7/demsar06a.html}
+
+\bibitem{mouret2015}
+Mouret, J.B., Clune, J.: {Illuminating search spaces by mapping elites}. arXiv
+  preprint arXiv:1504.04909 (2015), \url{https://arxiv.org/abs/1504.04909}
+
+\bibitem{muhlenbein1996}
+M{\"u}hlenbein, H., Paa{\ss}, G.: {From recombination of genes to the
+  estimation of distributions I. Binary parameters}. In: Voigt, H.M., Ebeling,
+  W., Rechenberg, I., Schwefel, H.P. (eds.) Parallel Problem Solving from
+  Nature --- {PPSN IV}. Lecture Notes in Computer Science, vol.~1141, pp.
+  178--187. Springer, Berlin, Heidelberg (1996).
+  \doi{10.1007/3-540-61723-X_982}
+
+\bibitem{uchoa2017}
+Uchoa, E., Pecin, D., Pessoa, A., Poggi, M., Vidal, T., Subramanian, A.: {New
+  benchmark instances for the Capacitated Vehicle Routing Problem}. European
+  Journal of Operational Research  \textbf{257}(3),  845--858 (2017).
+  \doi{10.1016/j.ejor.2016.08.012}
+
+\end{thebibliography}

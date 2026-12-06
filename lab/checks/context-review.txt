@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-06",
+  "scope": "Retrospective checks; frozen parameters, results and source hashes unchanged",
+  "independent_arithmetic": {
+    "medians": 100,
+    "comparisons": 17,
+    "exact_sign_p_and_holm": "PASS",
+    "official_evaluations": 50000000
+  },
+  "stratified_sensitivity": {
+    "status": "Retrospective robustness analysis, not the preregistered test",
+    "eligible_stratum_sizes": [
+      8,
+      7,
+      7,
+      18,
+      12
+    ],
+    "null": "Uniformly chosen eligible instance has unconditional sample-median win probability <= 1/2",
+    "assumptions": "Two cases sampled without replacement per stratum; independent run streams conditional on cases",
+    "all_ten_wins_probability_upper_bound": 0.002016293731826645,
+    "bonferroni_17_upper_bound": 0.03427699344105297,
+    "applies_to": [
+      [
+        "BlackBoxMixedEA",
+        "OnePlusOneEA"
+      ],
+      [
+        "GrayBoxLocalSearch",
+        "OnePlusOneEA"
+      ],
+      [
+        "GrayBoxLocalSearch",
+        "GreedyInitializedEA"
+      ]
+    ],
+    "scope_limit": "Only 52 eligible cases, n=100..449; no inference to the whole 100-case library"
+  },
+  "adaptation_analysis": {
+    "success_probability_upper_bound": "P(strict improvement | theta) <= 1-exp(-theta)",
+    "unclipped_log_drift": "((5*p_success-1)/4)*log(alpha)",
+    "theta_below_which_target_one_fifth_is_impossible": 0.2231435513142097,
+    "success_upper_bound_at_theta_0_1": 0.09516258196404048,
+    "interpretation": "Structural weakness of this strict-success Poisson regulator; not a violation of the lab task"
+  },
+  "adaptation_replays": [
+    {
+      "instance": "X-n134-k13",
+      "repeat": 0,
+      "mutations": 13299,
+      "zero_inversions": 11659,
+      "pre_mutation_theta_at_lower_bound": 12377,
+      "saved_result_reproduced": true
+    },
+    {
+      "instance": "X-n120-k6",
+      "repeat": 0,
+      "mutations": 11899,
+      "zero_inversions": 10368,
+      "pre_mutation_theta_at_lower_bound": 11114,
+      "saved_result_reproduced": true
+    },
+    {
+      "instance": "X-n181-k23",
+      "repeat": 0,
+      "mutations": 17999,
+      "zero_inversions": 15802,
+      "pre_mutation_theta_at_lower_bound": 16850,
+      "saved_result_reproduced": true
+    },
+    {
+      "instance": "X-n190-k8",
+      "repeat": 0,
+      "mutations": 18899,
+      "zero_inversions": 16871,
+      "pre_mutation_theta_at_lower_bound": 17990,
+      "saved_result_reproduced": true
+    },
+    {
+      "instance": "X-n242-k48",
+      "repeat": 0,
+      "mutations": 24099,
+      "zero_inversions": 21300,
+      "pre_mutation_theta_at_lower_bound": 22847,
+      "saved_result_reproduced": true
+    },
+    {
+      "instance": "X-n247-k47",
+      "repeat": 0,
+      "mutations": 24599,
+      "zero_inversions": 21754,
+      "pre_mutation_theta_at_lower_bound": 23148,
+      "saved_result_reproduced": true
+    },
+    {
+      "instance": "X-n303-k21",
+      "repeat": 0,
+      "mutations": 30199,
+      "zero_inversions": 26612,
+      "pre_mutation_theta_at_lower_bound": 28335,
+      "saved_result_reproduced": true
+    },
+    {
+      "instance": "X-n298-k31",
+      "repeat": 0,
+      "mutations": 29699,
+      "zero_inversions": 26387,
+      "pre_mutation_theta_at_lower_bound": 27882,
+      "saved_result_reproduced": true
+    },
+    {
+      "instance": "X-n411-k19",
+      "repeat": 0,
+      "mutations": 40999,
+      "zero_inversions": 36229,
+      "pre_mutation_theta_at_lower_bound": 38338,
+      "saved_result_reproduced": true
+    },
+    {
+      "instance": "X-n384-k52",
+      "repeat": 0,
+      "mutations": 38299,
+      "zero_inversions": 34155,
+      "pre_mutation_theta_at_lower_bound": 36445,
+      "saved_result_reproduced": true
+    }
+  ],
+  "adaptation_replay_totals": {
+    "scope": "Repeat 0 on each of ten cases; not all 200 adaptive runs",
+    "mutations": 249990,
+    "zero_inversions": 221137,
+    "theta_at_lower_bound": 235326
+  }
+}

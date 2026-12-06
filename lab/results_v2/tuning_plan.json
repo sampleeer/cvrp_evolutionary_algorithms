@@ -1,0 +1,140 @@
+{
+  "training_instances": [
+    "X-n101-k25",
+    "X-n200-k36",
+    "X-n195-k51",
+    "X-n223-k34"
+  ],
+  "seeds": [
+    151100,
+    151101,
+    151102,
+    151103,
+    151104
+  ],
+  "grids": {
+    "NonElitistEA": [
+      {
+        "mu": 1,
+        "offspring_count": 4
+      },
+      {
+        "mu": 4,
+        "offspring_count": 12
+      },
+      {
+        "mu": 6,
+        "offspring_count": 24
+      }
+    ],
+    "SimulatedAnnealing": [
+      {
+        "start_fraction": 0.001,
+        "end_fraction": 0.0001
+      },
+      {
+        "start_fraction": 0.005,
+        "end_fraction": 0.0001
+      },
+      {
+        "start_fraction": 0.02,
+        "end_fraction": 0.0001
+      }
+    ],
+    "AdaptiveMutationEA": [
+      {
+        "initial_theta": 1.0,
+        "alpha": 1.02
+      },
+      {
+        "initial_theta": 1.5,
+        "alpha": 1.05
+      },
+      {
+        "initial_theta": 3.0,
+        "alpha": 1.05
+      }
+    ],
+    "LehmerEDA": [
+      {
+        "population_size": 16,
+        "elite_count": 4,
+        "uniform_floor": 0.05
+      },
+      {
+        "population_size": 32,
+        "elite_count": 8,
+        "uniform_floor": 0.05
+      },
+      {
+        "population_size": 64,
+        "elite_count": 16,
+        "uniform_floor": 0.05
+      }
+    ],
+    "QualityDiversityEA": [
+      {
+        "single_inversion_probability": 0.5
+      },
+      {
+        "single_inversion_probability": 0.75
+      },
+      {
+        "single_inversion_probability": 1.0
+      }
+    ],
+    "BlackBoxMixedEA": [
+      {
+        "insertion_probability": 0.0,
+        "patience_factor": 1.0,
+        "kick_count": 3
+      },
+      {
+        "insertion_probability": 0.0,
+        "patience_factor": 3.0,
+        "kick_count": 3
+      },
+      {
+        "insertion_probability": 0.25,
+        "patience_factor": 1.0,
+        "kick_count": 3
+      },
+      {
+        "insertion_probability": 0.25,
+        "patience_factor": 3.0,
+        "kick_count": 3
+      },
+      {
+        "insertion_probability": 0.5,
+        "patience_factor": 1.0,
+        "kick_count": 3
+      },
+      {
+        "insertion_probability": 0.5,
+        "patience_factor": 3.0,
+        "kick_count": 3
+      }
+    ],
+    "GrayBoxLocalSearch": [
+      {
+        "edge_neighbors": 6,
+        "relocation_neighbors": 4,
+        "patience_factor": 0.5
+      },
+      {
+        "edge_neighbors": 12,
+        "relocation_neighbors": 8,
+        "patience_factor": 0.5
+      },
+      {
+        "edge_neighbors": 24,
+        "relocation_neighbors": 12,
+        "patience_factor": 0.5
+      }
+    ]
+  },
+  "criterion": "mean per-instance mean Q_B / baseline mean Q_B; lower wins",
+  "baseline": "OnePlusOneEA except gray-box uses GreedyInitializedEA",
+  "test_results_read": false,
+  "created_utc": "2026-11-15T15:59:19.461406+00:00"
+}

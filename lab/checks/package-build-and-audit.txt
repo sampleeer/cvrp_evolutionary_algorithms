@@ -1,0 +1,54 @@
+Rebuilding both native extensions from ZIP sources.
+running build_ext
+building 'CVRP._cvrp_cpp' extension
+creating build
+creating build/temp.macosx-12.5-arm64-cpython-310
+creating build/temp.macosx-12.5-arm64-cpython-310/CVRP
+creating build/temp.macosx-12.5-arm64-cpython-310/CVRP/cpp
+clang -Wno-unused-result -Wsign-compare -Wunreachable-code -DNDEBUG -g -fwrapv -O3 -Wall -I/opt/homebrew/opt/xz/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -I/opt/homebrew/opt/xz/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -I/Users/pavelnehaenko/.pyenv/versions/3.10.1/lib/python3.10/site-packages/pybind11/include -I/Users/pavelnehaenko/.pyenv/versions/3.10.1/include/python3.10 -c CVRP/cpp/cvrp.cpp -o build/temp.macosx-12.5-arm64-cpython-310/CVRP/cpp/cvrp.o -fvisibility=hidden -g0 -std=c++17 -mmacosx-version-min=10.14
+creating build/lib.macosx-12.5-arm64-cpython-310
+creating build/lib.macosx-12.5-arm64-cpython-310/CVRP
+clang++ -bundle -undefined dynamic_lookup -L/opt/homebrew/opt/readline/lib -L/opt/homebrew/opt/readline/lib -L/Users/pavelnehaenko/.pyenv/versions/3.10.1/lib -Wl,-rpath,/Users/pavelnehaenko/.pyenv/versions/3.10.1/lib -L/opt/homebrew/opt/xz/lib -L/opt/homebrew/lib -Wl,-rpath,/opt/homebrew/lib -L/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib -L/opt/homebrew/opt/readline/lib -L/opt/homebrew/opt/readline/lib -L/Users/pavelnehaenko/.pyenv/versions/3.10.1/lib -Wl,-rpath,/Users/pavelnehaenko/.pyenv/versions/3.10.1/lib -L/opt/homebrew/opt/xz/lib -L/opt/homebrew/lib -Wl,-rpath,/opt/homebrew/lib -L/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib build/temp.macosx-12.5-arm64-cpython-310/CVRP/cpp/cvrp.o -L/Users/pavelnehaenko/.pyenv/versions/3.10.1/lib -o build/lib.macosx-12.5-arm64-cpython-310/CVRP/_cvrp_cpp.cpython-310-darwin.so -mmacosx-version-min=10.14
+ld: warning: duplicate -rpath '/Users/pavelnehaenko/.pyenv/versions/3.10.1/lib' ignored
+ld: warning: duplicate -rpath '/opt/homebrew/lib' ignored
+ld: warning: search path '/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib' not found
+ld: warning: search path '/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib' not found
+building 'CVRP._split_trace' extension
+clang -Wno-unused-result -Wsign-compare -Wunreachable-code -DNDEBUG -g -fwrapv -O3 -Wall -I/opt/homebrew/opt/xz/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -I/opt/homebrew/opt/xz/include -I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -I/Users/pavelnehaenko/.pyenv/versions/3.10.1/lib/python3.10/site-packages/pybind11/include -I/Users/pavelnehaenko/.pyenv/versions/3.10.1/include/python3.10 -c CVRP/cpp/split_trace.cpp -o build/temp.macosx-12.5-arm64-cpython-310/CVRP/cpp/split_trace.o -fvisibility=hidden -g0 -std=c++17 -mmacosx-version-min=10.14
+clang++ -bundle -undefined dynamic_lookup -L/opt/homebrew/opt/readline/lib -L/opt/homebrew/opt/readline/lib -L/Users/pavelnehaenko/.pyenv/versions/3.10.1/lib -Wl,-rpath,/Users/pavelnehaenko/.pyenv/versions/3.10.1/lib -L/opt/homebrew/opt/xz/lib -L/opt/homebrew/lib -Wl,-rpath,/opt/homebrew/lib -L/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib -L/opt/homebrew/opt/readline/lib -L/opt/homebrew/opt/readline/lib -L/Users/pavelnehaenko/.pyenv/versions/3.10.1/lib -Wl,-rpath,/Users/pavelnehaenko/.pyenv/versions/3.10.1/lib -L/opt/homebrew/opt/xz/lib -L/opt/homebrew/lib -Wl,-rpath,/opt/homebrew/lib -L/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib build/temp.macosx-12.5-arm64-cpython-310/CVRP/cpp/split_trace.o -L/Users/pavelnehaenko/.pyenv/versions/3.10.1/lib -o build/lib.macosx-12.5-arm64-cpython-310/CVRP/_split_trace.cpython-310-darwin.so -mmacosx-version-min=10.14
+ld: warning: duplicate -rpath '/Users/pavelnehaenko/.pyenv/versions/3.10.1/lib' ignored
+ld: warning: duplicate -rpath '/opt/homebrew/lib' ignored
+ld: warning: search path '/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib' not found
+ld: warning: search path '/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib' not found
+copying build/lib.macosx-12.5-arm64-cpython-310/CVRP/_cvrp_cpp.cpython-310-darwin.so -> CVRP
+copying build/lib.macosx-12.5-arm64-cpython-310/CVRP/_split_trace.cpython-310-darwin.so -> CVRP
+Running all tests from the extracted ZIP.
+test_adaptation_strict_success_and_log_balance (check_algorithms.AlgorithmChecks) ... ok
+test_all_solvers_budget_reproducibility_and_single_customer (check_algorithms.AlgorithmChecks) ... ok
+test_annealing_accepts_and_rejects_worsening (check_algorithms.AlgorithmChecks) ... ok
+test_annealing_cooling_endpoints (check_algorithms.AlgorithmChecks) ... ok
+test_black_box_access_is_size_only (check_algorithms.AlgorithmChecks) ... ok
+test_comma_selection_discards_better_parents (check_algorithms.AlgorithmChecks) ... ok
+test_fast_decoder_on_variable_demands_and_real_data (check_algorithms.AlgorithmChecks) ... ok
+test_fast_decoder_preserves_routes_and_ties (check_algorithms.AlgorithmChecks) ... ok
+test_lehmer_bijection_and_positive_probabilities (check_algorithms.AlgorithmChecks) ... ok
+test_qd_only_uses_count_after_evaluation (check_algorithms.AlgorithmChecks) ... ok
+test_sign_test_and_holm_known_cases (check_algorithms.AlgorithmChecks) ... ok
+test_baselines_budget_seed_and_global_best (check_foundation.FoundationChecks) ... ok
+test_black_box_baseline_reads_only_size (check_foundation.FoundationChecks) ... ok
+test_customer_count_excludes_depot (check_foundation.FoundationChecks) ... ok
+test_dp_against_exhaustive_boundary_masks (check_foundation.FoundationChecks) ... ok
+test_hand_calculated_example (check_foundation.FoundationChecks) ... ok
+test_native_matches_python (check_foundation.FoundationChecks) ... ok
+test_reject_invalid_permutations (check_foundation.FoundationChecks) ... ok
+test_repeat_calls_cost_budget_and_best_survives_worsening (check_foundation.FoundationChecks) ... ok
+test_route_descriptor_has_no_budget_charge (check_foundation.FoundationChecks) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 1.688s
+
+OK
+Auditing saved data from the extracted ZIP.
+PASS: 540 train runs, 2000 final runs, 3620 QD elites, 17 comparisons.
+PASS: original evaluator/baselines, frozen source hashes, disjoint cases, seeds, budgets, solutions, statistics.
+PASS: extracted ZIP builds and all 20 tests and full data audit pass.

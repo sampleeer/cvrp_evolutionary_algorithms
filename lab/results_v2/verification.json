@@ -1,0 +1,63 @@
+{
+  "verified_utc": "2026-11-15T16:56:34.342967+00:00",
+  "unit_tests_passed": 20,
+  "selected_configuration_solves_verified": 160,
+  "tuning_runs": 540,
+  "final_runs": 2000,
+  "official_fitness_evaluations": 50000000,
+  "qd_elites_verified": 3620,
+  "independent_audit": "PASS: 540 train runs, 2000 final runs, 3620 QD elites, 17 comparisons.\nPASS: original evaluator/baselines, frozen source hashes, disjoint cases, seeds, budgets, solutions, statistics.\n",
+  "pdf_pages_visually_reviewed": 10,
+  "pdf_sha256": "a406e9a00cf354e9f7dc9d51b6111f44b6a7fa0a697c44f69e4e569fb7cd8045",
+  "personal_data_pending": [],
+  "zip_sources_rebuilt": true,
+  "extracted_zip_all_tests_passed": true,
+  "extracted_zip_data_audit_passed": true,
+  "report_updated_utc": "2026-12-06T12:26:54.809805+00:00",
+  "report_identity": {
+    "name": "Нехаенко Павел",
+    "group": "М4142"
+  },
+  "isu_omitted_at_author_request": true,
+  "titlepage_visually_reviewed": true,
+  "course_review": {
+    "date": "2026-12-02",
+    "verified_replays": 100,
+    "qd_replays_with_original_routes": 10,
+    "qd_history_values_compared": 250000,
+    "log": "checks/course-review.txt"
+  },
+  "context_review": {
+    "date": "2026-12-06",
+    "unit_tests_passed": 20,
+    "original_CVRP_files_identical": 111,
+    "saved_best_solutions_rechecked": 2000,
+    "qd_elites_rechecked": 3620,
+    "independent_medians_recomputed": 100,
+    "comparisons_recomputed": 17,
+    "adaptive_repeat_0_replays": 10,
+    "adaptive_mutation_steps": 249990,
+    "adaptive_zero_inversions": 221137,
+    "adaptive_steps_at_lower_theta_bound": 235326,
+    "stratified_sensitivity_bonferroni_upper_bound": 0.03427699344105297,
+    "sensitivity_is_retrospective": true,
+    "log": "checks/context-review.txt",
+    "review": "../ALGORITHM-REVIEW.md",
+    "report_unchanged_at_initial_audit": true
+  },
+  "report_revision": {
+    "date": "2026-12-06",
+    "changes": [
+      "statistical model and separate retrospective stratified sensitivity bound",
+      "measured adaptive-mutation diagnostics",
+      "interpretation of effect precision and scope",
+      "Holm header escaping"
+    ],
+    "frozen_source_data_hashes_unchanged": 20,
+    "median_values_unchanged": 100,
+    "statistical_rows_unchanged": 17,
+    "latex_warnings": 0,
+    "pages_visually_reviewed": 10,
+    "log": "checks/report-final-review.txt"
+  }
+}

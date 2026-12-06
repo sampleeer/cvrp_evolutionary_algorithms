@@ -1,0 +1,30 @@
+Course review — 2026-12-02
+
+PASS: 20 unit tests and the saved-data audit.
+PASS: 111 CVRP files identical to the instructor ZIP, including 100 XML instances.
+PASS: stratified test selection, 540 tuning rows, 24 scores and chosen settings evaluated independently.
+PASS: 100 medians, 17 exact sign tests and all Holm values recomputed from CSV.
+PASS: 2,000 best solutions, 3,620 QD elites and 50,000,000 objective evaluations checked.
+PASS: all 9 report pages rendered and visually inspected.
+
+Replays with frozen parameters and stored repeat-0 seeds
+X-n134-k13: QD original routes() and accelerated DP match on full history (13300 evaluations) and 7 elites
+PASS: X-n134-k13 repeat 0, all ten solvers match saved costs and permutations
+X-n120-k6: QD original routes() and accelerated DP match on full history (11900 evaluations) and 5 elites
+PASS: X-n120-k6 repeat 0, all ten solvers match saved costs and permutations
+X-n181-k23: QD original routes() and accelerated DP match on full history (18000 evaluations) and 11 elites
+PASS: X-n181-k23 repeat 0, all ten solvers match saved costs and permutations
+X-n242-k48: QD original routes() and accelerated DP match on full history (24100 evaluations) and 21 elites
+X-n190-k8: QD original routes() and accelerated DP match on full history (18900 evaluations) and 4 elites
+X-n247-k47: QD original routes() and accelerated DP match on full history (24600 evaluations) and 18 elites
+PASS: X-n190-k8 repeat 0, all ten solvers match saved costs and permutations
+PASS: X-n242-k48 repeat 0, all ten solvers match saved costs and permutations
+PASS: X-n247-k47 repeat 0, all ten solvers match saved costs and permutations
+X-n298-k31: QD original routes() and accelerated DP match on full history (29700 evaluations) and 21 elites
+X-n303-k21: QD original routes() and accelerated DP match on full history (30200 evaluations) and 20 elites
+PASS: X-n303-k21 repeat 0, all ten solvers match saved costs and permutations
+PASS: X-n298-k31 repeat 0, all ten solvers match saved costs and permutations
+X-n384-k52: QD original routes() and accelerated DP match on full history (38300 evaluations) and 30 elites
+X-n411-k19: QD original routes() and accelerated DP match on full history (41000 evaluations) and 38 elites
+PASS: X-n411-k19 repeat 0, all ten solvers match saved costs and permutations
+PASS: X-n384-k52 repeat 0, all ten solvers match saved costs and permutations

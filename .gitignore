@@ -1,0 +1,36 @@
+# Python and native build outputs
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+*.dll
+*.pyd
+*.o
+*.obj
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.cache/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local editor and system files
+.DS_Store
+.idea/
+.vscode/
+.env
+.env.*
+
+# LaTeX intermediate files; keep PDF, TeX, bibliography and figures
+*.aux
+*.log
+*.out
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Rebuild distributable archives when needed
+*.zip

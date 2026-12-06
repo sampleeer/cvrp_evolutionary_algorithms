@@ -1,0 +1,18 @@
+Python: 3.10.1 (main, Feb 22 2023, 22:38:25) [Clang 14.0.0 (clang-1400.0.29.202)]
+Executable: /Users/pavelnehaenko/.pyenv/versions/3.10.1/bin/python3
+Architecture: arm64
+
+test_baselines_budget_seed_and_global_best (check_foundation.FoundationChecks) ... ok
+test_black_box_baseline_reads_only_size (check_foundation.FoundationChecks) ... ok
+test_customer_count_excludes_depot (check_foundation.FoundationChecks) ... ok
+test_dp_against_exhaustive_boundary_masks (check_foundation.FoundationChecks) ... ok
+test_hand_calculated_example (check_foundation.FoundationChecks) ... ok
+test_native_matches_python (check_foundation.FoundationChecks) ... ok
+test_reject_invalid_permutations (check_foundation.FoundationChecks) ... ok
+test_repeat_calls_cost_budget_and_best_survives_worsening (check_foundation.FoundationChecks) ... ok
+test_route_descriptor_has_no_budget_charge (check_foundation.FoundationChecks) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.120s
+
+OK

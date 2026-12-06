@@ -1,0 +1,4 @@
+# Preserve exact source/data bytes: the frozen protocol checks SHA-256.
+* -text
+*.png binary
+*.pdf binary

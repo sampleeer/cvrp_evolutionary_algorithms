@@ -1,0 +1,10 @@
+Report revision - 2026-12-06
+
+PASS: 20 frozen source/data SHA-256 hashes unchanged from before the report revision.
+PASS: all 100 median values and 17 statistical table rows unchanged.
+PASS: adaptive diagnostic counts and stratified sensitivity values match checks/context-review.txt.
+PASS: report TeX contains no carriage returns.
+PASS: LaTeX build completed without warnings, overfull/underfull boxes or undefined references.
+PASS: all 10 final PDF pages rendered with Poppler and visually inspected.
+PASS: title identity is Нехаенко Павел, М4142; ISU omitted at author request.
+PDF SHA-256: a406e9a00cf354e9f7dc9d51b6111f44b6a7fa0a697c44f69e4e569fb7cd8045

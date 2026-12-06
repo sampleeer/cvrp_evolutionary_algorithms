@@ -1,0 +1,37 @@
+{
+  "OnePlusOneEA": {},
+  "GreedyInitializedEA": {},
+  "NonElitistEA": {
+    "mu": 6,
+    "offspring_count": 24
+  },
+  "SimulatedAnnealing": {
+    "start_fraction": 0.001,
+    "end_fraction": 0.0001
+  },
+  "AdaptiveMutationEA": {
+    "initial_theta": 3.0,
+    "alpha": 1.05
+  },
+  "LehmerEDA": {
+    "population_size": 32,
+    "elite_count": 8,
+    "uniform_floor": 0.05
+  },
+  "QualityDiversityEA": {
+    "single_inversion_probability": 1.0
+  },
+  "BlackBoxMixedEA": {
+    "insertion_probability": 0.25,
+    "patience_factor": 3.0,
+    "kick_count": 3
+  },
+  "GrayBoxLocalSearch": {
+    "edge_neighbors": 6,
+    "relocation_neighbors": 4,
+    "patience_factor": 0.5
+  },
+  "FixedMutationEA": {
+    "theta": 3.0
+  }
+}
